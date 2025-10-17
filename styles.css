@@ -17,11 +17,16 @@ body {
     padding: 20px;
     display: flex;
     justify-content: space-around;
-    background-image: url(images/background.png);
+    background-image: url(images/bg.gif);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     text-align: center;
+}
+
+p, h3, h4 {
+    padding: 10px;
+    margin: 10px;
 }
 
 h3 {
